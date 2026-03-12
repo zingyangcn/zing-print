@@ -1,6 +1,6 @@
 <template>
-  <div style="margin:16px">
-    <a-card :bordered="false" style="margin-bottom:16px">
+  <div style="margin:50px 0;padding:0 30px;width:100vw;margin-left:calc(50% - 50vw);box-sizing:border-box">
+    <a-card :bordered="false" style="width:100%;margin-bottom:16px">
       <div style="margin-bottom:12px;font-size:18px;font-weight:600">打印设置</div>
       <a-space direction="vertical" style="width:100%">
         <a-space>
@@ -24,7 +24,7 @@
       </a-space>
     </a-card>
 
-    <a-card :bordered="false" title="打印模板1设置">
+    <a-card :bordered="false" title="打印模板1设置" style="width:100%">
       <a-space direction="vertical" style="width:100%">
         <a-space>
           <div style="width:110px">字体大小</div>
