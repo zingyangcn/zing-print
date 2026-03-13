@@ -1,5 +1,5 @@
 <template>
-  <div style="margin:50px 0;padding:0 30px;width:100vw;margin-left:calc(50% - 50vw);box-sizing:border-box">
+  <div style="margin:50px 30px;box-sizing:border-box">
     <a-card :bordered="false" style="width:100%;margin-bottom:16px">
       <div style="margin-bottom:12px;font-size:18px;font-weight:600">打印设置</div>
       <a-space direction="vertical" style="width:100%">
