@@ -6,6 +6,6 @@
     "outDir": "./dist",
     "skipLibCheck": true
   },
-  "include": ["src/index.ts", "src/components/**/*.ts", "src/components/**/*.vue", "src/shims-vue.d.ts"],
+  "include": ["src/index.ts", "src/components/**/*.ts", "src/components/**/*.vue", "src/print/**/*.ts", "src/print/**/*.vue", "src/types/**/*.d.ts", "src/shims-vue.d.ts"],
   "exclude": ["src/main.ts", "src/App.vue", "src/components/HelloWorld.vue", "src/assets"]
 }

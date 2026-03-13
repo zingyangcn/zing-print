@@ -1,5 +1,5 @@
 {
-  "name": "@zingyang/zing-print",
+  "name": "@zinghub/zing-print",
   "version": "0.1.0",
   "description": "ERP 打印组件库基础骨架（Vue3 + Vite + TS + Ant Design Vue）",
   "type": "module",
